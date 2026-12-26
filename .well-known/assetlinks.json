@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.fyodoor.ulugbeyvr",
+        "sha256_cert_fingerprints": ["DC:57:1B:B3:F2:86:46:5F:BC:C6:77:F1:01:66:87:A4:6D:D8:AE:D1:6D:27:6C:B5:DB:7C:5C:A3:A0:04:C3:4B"]
+      }
+    }]
